@@ -1,0 +1,5 @@
+# Core frameworks (demos run without them via mock fallbacks)
+langgraph>=0.2
+langchain-openai>=0.1
+crewai>=0.40
+pyautogen>=0.2
